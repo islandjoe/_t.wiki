@@ -5,4 +5,4 @@ On the left is the WP-native underscores (_s) with its folder structure and supp
 By default, `Timber` has its view (as in the V in MVC) in a templates file folder named _views_. But rather than sticking with the Timber way of naming things, I want to go the path of least resistance. Since `_s` has already a similar templates file folder in _template-parts_, I'm going to stick the Timber template files there too, in that way, there would be less moving parts.
 
 ### timber.php ###
-`_s` has the extra (and extended) functions file inside the _inc_ directory. These are functions related to all things `_s`. So instead of mixing our `_t` related functions in one of those, we create this separate file so that everything is compartmentalized and modular.
+`_s` has defined some extra (and extended) functions in a couple of files in the _inc_ directory. These are functions related to all things `_s`, but instead of mixing our `_t` related functions there, we create this separate file (timber.php) so that everything is compartmentalized and modular.
